@@ -7,7 +7,9 @@ Messages to and from MQTT for lights take the following format:
     { 'cat' : fl_ch,
       'colour': 0,
       'id': 1}
-colour:
+colour
+------
+------
 0 -- clear/off
 1 -- single yellow
 2 -- double yellow
