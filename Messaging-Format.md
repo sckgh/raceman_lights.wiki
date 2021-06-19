@@ -1,6 +1,6 @@
 Messages
 --------
-Broker: `https://b-190dfe39-4d59-4d66-8a2a-7140f17999e1-1.mq.ap-southeast-2.amazonaws.com:8162/`
+Broker: [Broker URL](https://b-190dfe39-4d59-4d66-8a2a-7140f17999e1-1.mq.ap-southeast-2.amazonaws.com:8162/)
 
 Messages to and from MQTT for lights take the following format:
 
